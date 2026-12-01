@@ -5,7 +5,7 @@
 
 #include "base/i18n.h"
 
-using cutefish::i18n::tr;
+using dot::i18n::tr;
 
 namespace clockapp {
 

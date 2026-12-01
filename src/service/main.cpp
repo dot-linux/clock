@@ -14,19 +14,19 @@
 #include <string>
 #include <vector>
 
-namespace dbus = cutefish::base::dbus;
+namespace dbus = dot::base::dbus;
 
-// cutefish-clock-alarms [data folder]: the folder is for tests and trial runs.
+// dot-clock-alarms [data folder]: the folder is for tests and trial runs.
 int main(int argc, char** argv)
 {
-    cutefish::base::Locale::setProcessLocale();
-    cutefish::i18n::setDomain("cutefish-clock");
-    cutefish::base::EventLoop loop;
+    dot::base::Locale::setProcessLocale();
+    dot::i18n::setDomain("dot-clock");
+    dot::base::EventLoop loop;
     dbus::Connection* bus = dbus::Connection::session(&loop);
-    if (!bus || !bus->requestName("org.cutefish.ClockAlarms"))
+    if (!bus || !bus->requestName("org.dot.ClockAlarms"))
         return 0;
 
-    cutefish::base::SessionLanguage language(bus);
+    dot::base::SessionLanguage language(bus);
     clockapp::ClockStore store(argc > 1 ? clockapp::clockstore::pathIn(argv[1]) : clockapp::clockstore::defaultPath());
     store.watch();
     clockapp::TonePlayer player;

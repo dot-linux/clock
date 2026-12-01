@@ -15,7 +15,7 @@
 #include <string>
 #include <vector>
 
-using namespace cutefish::ui;
+using namespace dot::ui;
 
 namespace clockapp {
 
@@ -52,7 +52,7 @@ TimePicker::TimePicker(Window* window, bool twelveHour)
 
     std::vector<WheelColumn> columns{hours, minutes};
     if (twelveHour) {
-        const cutefish::base::Locale& locale = cutefish::base::Locale::system();
+        const dot::base::Locale& locale = dot::base::Locale::system();
         WheelColumn half;
         half.name = "picker:half";
         half.values = {locale.amText(), locale.pmText()};
@@ -99,7 +99,7 @@ bool TimePicker::typed(const KeyEvent& event)
 {
     if (event.text.size() != 1 || (event.modifiers & ~ShiftModifier))
         return false;
-    const char c = cutefish::base::strings::toAsciiLower(event.text[0]);
+    const char c = dot::base::strings::toAsciiLower(event.text[0]);
     if (m_twelveHour && (c == 'a' || c == 'p')) {
         m_wheels->setValue(Half, c == 'p' ? 1 : 0, true);
         if (onChanged)

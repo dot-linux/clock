@@ -5,7 +5,7 @@
 
 #include "ui/theme.h"
 
-using cutefish::ui::Theme;
+using dot::ui::Theme;
 
 namespace clockapp {
 
@@ -26,7 +26,7 @@ static void applyDark()
     Theme::setCurrent(theme);
 }
 
-cutefish::base::Subscription pinDarkAppearance()
+dot::base::Subscription pinDarkAppearance()
 {
     applyDark();
     return Theme::changed().connect([] { applyDark(); });

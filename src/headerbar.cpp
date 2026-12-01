@@ -21,7 +21,7 @@
 #include <cmath>
 #include <memory>
 
-using namespace cutefish::ui;
+using namespace dot::ui;
 
 namespace clockapp {
 

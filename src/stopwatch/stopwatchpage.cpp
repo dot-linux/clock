@@ -20,8 +20,8 @@
 #include <algorithm>
 #include <cmath>
 
-using namespace cutefish::ui;
-using cutefish::i18n::tr;
+using namespace dot::ui;
+using dot::i18n::tr;
 
 namespace clockapp {
 

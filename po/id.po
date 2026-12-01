@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: cutefish-clock\n"
-"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"Project-Id-Version: dot-clock\n"
+"Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-23 23:17+0800\n"
 "PO-Revision-Date: 2026-11-21 01:08+0800\n"
 "Last-Translator: \n"
@@ -161,7 +161,7 @@ msgstr "Pendar"
 msgid "Dawn"
 msgstr "Fajar"
 
-#: src/clockwindow.cpp cutefish-clock.desktop
+#: src/clockwindow.cpp dot-clock.desktop
 msgid "Clock"
 msgstr "Jam"
 
@@ -435,15 +435,15 @@ msgstr "{hours}:{minutes} JAM"
 msgid "{day}, {offset}"
 msgstr "{day}, {offset}"
 
-#: cutefish-clock.desktop
+#: dot-clock.desktop
 msgid "World clocks, alarms, a stopwatch and timers"
 msgstr "Jam dunia, alarm, stopwatch, dan timer"
 
-#: cutefish-clock.desktop
+#: dot-clock.desktop
 msgid "Clock;Time;Alarm;Timer;Stopwatch;World;Time Zone;"
 msgstr "Jam;Waktu;Alarm;Timer;Pengatur Waktu;Stopwatch;Dunia;Zona Waktu;Clock;Time;World;Time Zone;"
 
-#: src/service/cutefish-clock-alarms.desktop
+#: src/service/dot-clock-alarms.desktop
 msgid "Clock Alarms"
 msgstr "Alarm Jam"
 

@@ -10,10 +10,10 @@
 
 #include "base/i18n.h"
 
-using namespace cutefish;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
-using cutefish::i18n::trn;
+using namespace dot;
+using dot::i18n::format;
+using dot::i18n::tr;
+using dot::i18n::trn;
 
 namespace clockapp::world {
 

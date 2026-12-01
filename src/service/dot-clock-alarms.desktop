@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Clock Alarms
+Exec=dot-clock-alarms
+TryExec=dot-clock-alarms
+NoDisplay=true
+OnlyShowIn=Dot;

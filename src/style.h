@@ -32,24 +32,24 @@ inline double points(double size)
     return size * 4 / 3;
 }
 
-inline cutefish::ui::Color withAlpha(cutefish::ui::Color color, double alpha)
+inline dot::ui::Color withAlpha(dot::ui::Color color, double alpha)
 {
     return color.withAlpha(alpha * color.a / 255.0);
 }
 
-cutefish::ui::Color text();
-cutefish::ui::Color secondaryText();
-cutefish::ui::Color separator();
+dot::ui::Color text();
+dot::ui::Color secondaryText();
+dot::ui::Color separator();
 // The page under the header and the cards on it.
-cutefish::ui::Color page();
-cutefish::ui::Color card();
+dot::ui::Color page();
+dot::ui::Color card();
 // The track a control on the page or header gets.
-cutefish::ui::Color controlTint();
-cutefish::ui::Color accent();
+dot::ui::Color controlTint();
+dot::ui::Color accent();
 // Start buttons and running states.
-cutefish::ui::Color green();
+dot::ui::Color green();
 // Stop, cancel and delete.
-cutefish::ui::Color red();
+dot::ui::Color red();
 
 // On the device pixel grid of the scale.
 inline double snap(double value, double scale)
